@@ -1,0 +1,315 @@
+{
+ "canvas": [
+  3072,
+  4096
+ ],
+ "axes": {
+  "x": {
+   "id": "ParamAngleX",
+   "keys": [
+    -30,
+    -15,
+    0,
+    15,
+    30
+   ]
+  },
+  "y": {
+   "id": "ParamAngleY",
+   "keys": [
+    -20,
+    0,
+    20
+   ]
+  }
+ },
+ "head": {
+  "pivot": [
+   1536,
+   712
+  ],
+  "radius": 305,
+  "yaw": 23,
+  "pitch": 13,
+  "track": [
+   "cheekLeft",
+   "cheekRight"
+  ],
+  "pitchParallax": 0.4
+ },
+ "anchors": {
+  "cheekLeft": {
+   "layer": "face_base",
+   "at": [
+    1310,
+    756
+   ]
+  },
+  "cheekRight": {
+   "layer": "face_base",
+   "at": [
+    1772,
+    756
+   ]
+  },
+  "crown": {
+   "layer": "hair_bangs",
+   "at": [
+    1539,
+    249
+   ]
+  },
+  "forelock": {
+   "layer": "bangs_R",
+   "at": [
+    1510,
+    309
+   ]
+  },
+  "rear": {
+   "layer": "back_hair",
+   "at": [
+    1540,
+    199
+   ]
+  },
+  "lockRight": {
+   "layer": "hair_side_L",
+   "at": [
+    1812,
+    544
+   ]
+  },
+  "lockLeft": {
+   "layer": "hair_side_R",
+   "at": [
+    1260,
+    544
+   ]
+  },
+  "earRight": {
+   "layer": "ear_L",
+   "at": [
+    1803,
+    725
+   ]
+  },
+  "earLeft": {
+   "layer": "ear_R",
+   "at": [
+    1272,
+    725
+   ]
+  },
+  "bunRight": {
+   "layer": "bun_L",
+   "at": [
+    1940,
+    747
+   ]
+  },
+  "bunLeft": {
+   "layer": "bun_R",
+   "at": [
+    1127,
+    747
+   ]
+  },
+  "wispRight": {
+   "layer": "wisp_back_L"
+  },
+  "wispLeft": {
+   "layer": "wisp_back_R"
+  },
+  "flower": {
+   "layer": "pin_flower_L",
+   "at": [
+    1900,
+    596
+   ]
+  },
+  "bead": {
+   "layer": "pin_beads_L",
+   "at": [
+    1986,
+    592
+   ]
+  }
+ },
+ "rules": [
+  {
+   "anchors": [
+    "crown"
+   ],
+   "depth": 0.32,
+   "blend": [
+    0.75,
+    0.25
+   ],
+   "width": [
+    0.982,
+    0,
+    0
+   ],
+   "cap": {
+    "relief": 0.38,
+    "vertical": 0.34,
+    "radius": 0.49,
+    "hardness": 0.13
+   }
+  },
+  {
+   "anchors": [
+    "rear"
+   ],
+   "cage": true,
+   "depth": -0.06,
+   "blend": [
+    0.6,
+    0.2
+   ],
+   "width": [
+    0.976,
+    0,
+    0
+   ]
+  },
+  {
+   "anchors": [
+    "lockRight",
+    "lockLeft"
+   ],
+   "depth": 0.072,
+   "compress": 0.2,
+   "blend": [
+    0.87,
+    0.45
+   ],
+   "influence": {
+    "offset": [
+     0,
+     0.16
+    ],
+    "radius": 0.5,
+    "hardness": 0.47
+   }
+  },
+  {
+   "anchors": [
+    "bunRight",
+    "bunLeft"
+   ],
+   "depth": -0.055,
+   "compress": 1.04,
+   "blend": [
+    0.98,
+    0.86
+   ],
+   "width": [
+    1,
+    -0.113,
+    0.016
+   ],
+   "height": [
+    1,
+    -0.025,
+    0.007
+   ]
+  },
+  {
+   "anchors": [
+    "wispRight",
+    "wispLeft"
+   ],
+   "follow": [
+    "bunRight",
+    "bunLeft"
+   ],
+   "inheritScale": true
+  },
+  {
+   "anchors": [
+    "flower"
+   ],
+   "follow": [
+    "lockRight"
+   ],
+   "blend": [
+    0.93,
+    0.9
+   ],
+   "width": [
+    1,
+    -0.065,
+    0.01
+   ]
+  },
+  {
+   "anchors": [
+    "bead"
+   ],
+   "follow": [
+    "flower"
+   ],
+   "inheritScale": true
+  },
+  {
+   "anchors": [
+    "earRight"
+   ],
+   "depth": -0.075,
+   "compress": 0.66,
+   "farInset": 0.035,
+   "nearOut": 0.018,
+   "blend": [
+    1,
+    0.84
+   ],
+   "width": [
+    1,
+    -0.127,
+    0.028
+   ],
+   "height": [
+    1,
+    -0.034,
+    0.01
+   ]
+  },
+  {
+   "anchors": [
+    "earLeft"
+   ],
+   "depth": -0.075,
+   "compress": 0.66,
+   "farInset": 0.066,
+   "nearOut": 0.032,
+   "blend": [
+    1,
+    0.84
+   ],
+   "width": [
+    1,
+    -0.127,
+    0.048
+   ],
+   "height": [
+    1,
+    -0.034,
+    0.01
+   ]
+  }
+ ],
+ "opacity": [
+  {
+   "anchor": "earRight",
+   "target": "warp:WarpDeformEarOcclusionL",
+   "far": 0.965
+  },
+  {
+   "anchor": "earLeft",
+   "target": "warp:WarpDeformEarOcclusionR",
+   "far": 0.965
+  }
+ ]
+}

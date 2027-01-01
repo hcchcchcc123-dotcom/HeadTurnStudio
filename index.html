@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HeadTurn Studio · 九轴工作台</title><link rel="stylesheet" href="studio.css">
+<script src="live2dcubismcore.min.js"></script><script src="pixi-6.5.10.min.js"></script><script src="pixi-live2d-display-0.4.0.cubism4.min.js"></script>
+</head><body>
+<header>
+<div class="brand"><svg width="35" height="35" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 3 33 11 18 19 3 11Z" fill="#6ee1c3" fill-opacity=".18"/><path d="m3 18 15 8 15-8M3 25l15 8 15-8"/><path d="m11 11 7-3.5 7 3.5-7 3.5z" fill="currentColor"/></svg>HeadTurn <span>Studio</span></div>
+<div class="divider"></div><select id="models" aria-label="角色"></select><button id="open" data-i="folder">打开模型</button>
+<div class="spacer"></div>
+<button id="load" data-i="up">读配置</button><button id="save" data-i="down">存配置</button>
+<button id="bake" data-i="box" class="primary">生成工程</button></header>
+<main><section>
+<div class="bar"><div class="seg"><button id="nine" class="active" data-i="grid">九轴</button><button id="solo" data-i="solo">单姿势</button></div>
+<button id="play" data-i="play">转头预览</button><div class="spacer"></div><button id="orig" title="对照运行包原始状态" data-i="split">看原版</button><button id="pin" title="显示材质点" data-i="target">锚点</button><button id="snap" title="保存 PNG" data-i="image"></button>
+</div>
+<div id="stage"><div id="grid"></div><div id="splash"><b>载入九轴视图</b><span>正在初始化本地渲染器…</span></div></div>
+<div class="bottom"><button id="center" title="重置镜头" data-i="fit">居中</button>
+<button id="minus" title="缩小">−</button><span id="zoom">100%</span><button id="plus" title="放大">+</button>
+<div class="spacer"></div><span id="tip">单击放大 · 滚轮缩放 · 右键拖动画面</span>
+<div class="spacer"></div><button id="paper" title="切换底色"><i></i>底色</button></div>
+</section>
+<aside><div class="ab"><h1>转头参数</h1><button id="reset" data-i="reset">还原</button></div>
+<div id="tabs"><button data-t="head" class="active">头部</button><button data-t="part">部件</button><button data-t="joint">接缝</button></div>
+<div id="controls"></div><div class="asideend"><button id="map" data-i="map">图层与锚点</button><button id="templates">角色预设</button></div></aside></main>
+<footer><span class="dot"></span><span id="status">本地工作台</span><div class="spacer"></div><span id="info"></span><div class="divider"></div>HeadTurn Kit　1.1</footer>
+<dialog id="dialog"><form method="dialog"><button id="close" aria-label="关闭">×</button></form><h2 id="title"></h2><div id="content"></div></dialog><div id="toast"></div>
+<script src="studio.js"></script></body></html>

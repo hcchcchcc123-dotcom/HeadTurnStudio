@@ -1,0 +1,17 @@
+{
+  "canvas":[864,1152],
+  "axes":{"x":{"id":"ParamAngleX","keys":[-30,0,30]},"y":{"id":"ParamAngleY","keys":[-20,0,20]}},
+  "head":{"pivot":[434,352],"radius":120,"yaw":18,"pitch":11,"track":["left","right"],"pitchParallax":0.30},
+  "anchors":{
+    "left":{"layer":"face_base","at":[361,377]},
+    "right":{"layer":"face_base","at":[506,377]},
+    "part":{"layer":"hair_bangs","at":[433,251]},
+    "hat":{"layer":"headwear","at":[433,211]},
+    "lengthLeft":{"layer":"hair_side_R","at":[329,385]},
+    "lengthRight":{"layer":"hair_side_L","at":[537,385]}
+  },
+  "rules":[
+    {"anchors":["hat"],"cage":true,"follow":["part"],"blend":[0.52,0.42]},
+    {"anchors":["lengthLeft","lengthRight"],"cage":true,"depth":0.04,"compress":0.55,"blend":[0.28,0.14]}
+  ]
+}
